@@ -53,5 +53,9 @@ body .gp-tablist{border-color:var(--line);font-family:var(--sans)}body .gp-tabli
 body .gp-code button{background:var(--bg);color:var(--text);border-color:var(--line);font-family:var(--sans)}
 body .gp-toc{background:var(--panel);border-color:var(--line);font-family:var(--sans)}body .gp-toc ul{padding:0!important}body .gp-toc a{color:var(--soft);text-decoration:none}body .gp-toc a:hover{text-decoration:underline}body .gp-toc a.gp-on{color:var(--text)}
 @media(min-width:1320px){body .gp-toc{position:fixed;background:none;left:calc(50% + 400px);top:96px;max-height:calc(100vh - 130px)}}
+/* Contents list in posts: small, so the text stays the focus */
+body .post-content .gp-toc summary{font-size:.875rem}
+body .post-content .gp-toc li{font-size:.8125rem;line-height:1.35;margin:.45em 0}body .post-content .gp-toc li.gp-sub{font-size:.78rem;padding-left:12px}
+@media(max-width:1319px){body .post-content .gp-toc li{font-size:.875rem;margin:.6em 0}body .post-content .gp-toc li.gp-sub{font-size:.84rem}}
 @media(max-width:720px){.lead{grid-template-columns:1fr;gap:20px;padding:32px 0}.hero{padding-top:28px;padding-bottom:40px}.top nav{gap:14px}}
 @media print{.top,.foot,.around,.gp-toc{display:none!important}}
