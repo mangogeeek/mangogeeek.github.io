@@ -43,7 +43,9 @@ body .post-content p{margin:0 0 1em}body .post-content ul,body .post-content ol{
 body .post-content img{max-width:100%;height:auto;background:#fff;border-radius:6px}body .post-content figure{margin:1.5em 0}
 body .post-content code{font:.88em var(--mono);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:.1em .35em}
 body .post-content pre{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px;overflow-x:auto;font:.875rem/1.55 var(--mono)}body .post-content pre code{border:0;padding:0;background:none;font:inherit}
-body .post-content table{width:100%;border-collapse:collapse;font-size:.95em;color:var(--text)}body .post-content th,body .post-content td,body .post-content tr:nth-child(even) td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;background:none}body .post-content th{background:var(--panel);font-family:var(--sans);font-weight:600}
+/* Tables: smaller text in the menu font, so more fits on each line */
+body .post-content table{width:100%;border-collapse:collapse;font:400 .875rem/1.45 var(--sans);color:var(--text)}body .post-content th,body .post-content td,body .post-content tr:nth-child(even) td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;background:none}body .post-content th{background:var(--panel);font-family:var(--sans);font-weight:600}
+body .post-content td p,body .post-content th p{margin:0}body .post-content td p+p{margin-top:.35em}
 body .post-content>table{display:block;overflow-x:auto}
 body .post-content .gp-name{color:var(--name)}
 body .post-content .gp-note{background:var(--panel);border-left-color:#5B8DEF}body .post-content .gp-tip{border-left-color:#2E9E62}body .post-content .gp-warning{border-left-color:var(--mango)}body .post-content .gp-error{border-left-color:#D64545}
