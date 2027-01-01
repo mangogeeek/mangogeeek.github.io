@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="hero">
+<h1>{{ site.tagline }}</h1>
+<form class="search" role="search" id="search"><label for="q">Search the guides</label><input id="q" type="search" autocomplete="off" placeholder="For example, NFS or Entra"></form>
+</section>
+<section id="results" aria-live="polite" hidden></section>
+<div id="browse">
+{% if site.posts.size == 0 %}<p class="none">The first guide is on its way.</p>{% endif %}
+{% for post in site.posts limit: 1 %}
+<article class="lead"><a class="pic" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include thumb.html post=post %}</a>
+<div><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+<p>{{ post.description | default: post.excerpt | strip_html | truncate: 180 }}</p>
+<p class="when"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %B %Y' }}</time>{% for t in post.tags %} <a class="tag" href="{{ '/topics/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</p></div></article>
+{% endfor %}
+{% if site.posts.size > 1 %}
+<h2 class="more">More guides</h2>
+<div class="list">
+{% for post in site.posts offset: 1 %}
+<article><a class="pic" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include thumb.html post=post %}</a>
+<h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+<p class="when"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %B %Y' }}</time>{% for t in post.tags limit: 2 %} <a class="tag" href="{{ '/topics/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}</p></article>
+{% endfor %}
+</div>
+{% endif %}
+</div>

@@ -1,3 +1,21 @@
-title: "My Test Blog"
+title: "MangoGeek"
+tagline: "Cloud and backup, step by step"
+description: "Clear, step-by-step guides to cloud and backup, with diagrams you can follow."
 author: "Piyush"
-theme: minima
+url: "https://mangogeeek.github.io"
+baseurl: ""
+lang: en
+timezone: Asia/Kolkata
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# A post without tags is listed under "Other"
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
